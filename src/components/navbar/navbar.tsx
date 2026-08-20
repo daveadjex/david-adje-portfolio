@@ -77,11 +77,15 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="relative py-2 text-sm text-muted transition-colors duration-200 hover:text-white"
+              className="relative py-2 text-sm text-(--muted) transition-colors duration-200 hover:text-white"
+              style={{ color: "##8d929b"}}
             >
               {item.label}
 
-              <span className="absolute bottom-0 left-0 h-px w-0 bg-[#d8ff45] transition-all duration-200 hover:w-full" />
+              <span 
+                className="absolute bottom-0 left-0 h-px w-0 bg-[#d8ff45] transition-all duration-200 hover:w-full" 
+                style={{ color: "##8d929b"}}
+              />
             </a>
           ))}
         </div>

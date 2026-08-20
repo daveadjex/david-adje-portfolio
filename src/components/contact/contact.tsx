@@ -67,6 +67,7 @@ export function Contact() {
             <a
               href="mailto:adjedavidcypher@gmail.com"
               className="group mt-9 inline-flex items-center gap-3 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-(--background) transition-transform hover:-translate-y-0.5"
+              style={{color: "#000000"}}
             >
               Send me an email
 

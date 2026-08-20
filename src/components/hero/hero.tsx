@@ -109,7 +109,8 @@ export function Hero() {
           >
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-(--background) transition-transform duration-200 hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2 rounded-full text-(--background) bg-(--accent) px-6 py-3.5 text-sm font-semibold transition-transform duration-200 hover:-translate-y-0.5"
+              style={{color: "#000000"}}
             >
               View my work
 
@@ -123,7 +124,7 @@ export function Hero() {
               href="https://github.com/daveadjex"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-white/10 px-6 py-3.5 text-sm text-white/70 transition-colors hover:border-white/25 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-full border border-white/10 px-6 py-3.5 text-sm text-(--foreground) transition-colors hover:border-white/25 hover:text-white"
             >
               <FaGithub size={17} />
               GitHub
