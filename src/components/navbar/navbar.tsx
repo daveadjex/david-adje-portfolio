@@ -65,10 +65,10 @@ export function Navbar() {
           className="group text-2xl font-semibold tracking-tighter text-[#d8ff45]"
           aria-label="Dadje home"
         >
-          Dadje
           <span className="text-white transition-colors group-hover:text-[#d8ff45]">
-            .
+            Dadje
           </span>
+          .
         </a>
 
         {/* Desktop navigation */}
@@ -77,7 +77,7 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="relative py-2 text-sm text-white/45 transition-colors duration-200 hover:text-white"
+              className="relative py-2 text-sm text-muted transition-colors duration-200 hover:text-white"
             >
               {item.label}
 
@@ -100,7 +100,7 @@ export function Navbar() {
             href="#contact"
             className="rounded-full border border-white/10 px-5 py-2.5 text-sm text-white/70 transition-all duration-200 hover:border-[#d8ff45]/40 hover:text-[#d8ff45]"
           >
-            Let's talk
+            Let&apos;s talk
           </a>
         </div>
 

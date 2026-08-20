@@ -40,7 +40,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="border-t border-white/[0.06] py-28"
+      className="border-t border-white/6 py-28"
     >
       <div className="container">
         <div className="grid gap-16 lg:grid-cols-[1.15fr_0.85fr]">
@@ -66,13 +66,13 @@ export function Contact() {
 
             <a
               href="mailto:adjedavidcypher@gmail.com"
-              className="group mt-9 inline-flex items-center gap-3 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-[#08090b] transition-transform hover:-translate-y-0.5"
+              className="group mt-9 inline-flex items-center gap-3 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-(--background) transition-transform hover:-translate-y-0.5"
             >
               Send me an email
 
               <ArrowUpRight
                 size={17}
-                className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-(--background)"
               />
             </a>
           </div>
@@ -114,7 +114,7 @@ export function Contact() {
                   }}
                   className="group flex items-center gap-5 rounded-2xl border border-white/[0.07] bg-white/[0.018] p-5 transition-all hover:border-white/[0.14]"
                 >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.07] bg-white/[0.02]">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.07] bg-white/2">
                     <Icon
                       size={18}
                       strokeWidth={1.5}

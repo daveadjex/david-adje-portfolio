@@ -39,7 +39,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="flex items-center gap-5">
+            <div className="flex flex-wrap items-center gap-6">
               <a
                 href="https://github.com/daveadjex"
                 target="_blank"

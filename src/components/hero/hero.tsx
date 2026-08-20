@@ -109,13 +109,13 @@ export function Hero() {
           >
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-[#08090b] transition-transform duration-200 hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#d8ff45] px-6 py-3.5 text-sm font-semibold text-(--background) transition-transform duration-200 hover:-translate-y-0.5"
             >
               View my work
 
               <ArrowDownRight
                 size={17}
-                className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+                className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5 text-(--background)"
               />
             </a>
 
